@@ -25,14 +25,14 @@
   },
   "homepage": "https://github.com/yamatt/walking-tour#readme",
   "devDependencies": {
-    "@babel/core": "^8.1.7",
+    "@babel/core": "^8.1.9",
     "@babel/preset-env": "^8.1.5",
     "babel-loader": "^10.1.1",
     "css-loader": "^7.1.5",
     "html-webpack-plugin": "^5.6.8",
     "style-loader": "^4.0.0",
-    "webpack": "^5.113.0",
+    "webpack": "^5.114.1",
     "webpack-cli": "^7.3.3",
-    "webpack-dev-server": "^6.2.1"
+    "webpack-dev-server": "^6.4.1"
   }
 }
